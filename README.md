@@ -28,6 +28,8 @@ endorsed by Ontario 511, the ministry or the Government of Ontario.
 
 User documentation: [English](docs/en.md), [français](docs/fr.md).
 
+Ontario 511 and its logo are trademarks of His Majesty the King in Right of Ontario. This integration is unofficial and is not affiliated with, endorsed or sponsored by His Majesty the King in Right of Ontario.
+
 ## Development
 
 ```bash

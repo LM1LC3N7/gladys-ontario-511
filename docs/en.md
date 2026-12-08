@@ -22,6 +22,8 @@ official documentation (https://511on.ca/developers/doc and the pages of each en
 refusal 511on.ca gives to a missing or wrong key (seen live: HTTP 400 `{"Message":"Invalid Key"}`). The tests run
 against a fake server built from the documented samples. Please report any surprise on the forum.
 
+Ontario 511 and its logo are trademarks of His Majesty the King in Right of Ontario. This integration is unofficial and is not affiliated with, endorsed or sponsored by His Majesty the King in Right of Ontario.
+
 ## Getting a developer key
 
 1. Create an account on [511on.ca](https://511on.ca/) and open the developer area

@@ -24,6 +24,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): logo NOT used: https://www.ontario.ca/page/open-government-licence-ontario excludes the names, crests, logos and official symbols of the Information Provider from the licence, no other grant found (https://511on.ca/about/disclaimer, no press kit); owner His Majesty the King in Right of Ontario read in that disclaimer (publisher of 511on.ca).
+
 - **Version 0.1.0** set by hand in package.json, package-lock.json, the manifest and its `docker_image`
   (`ghcr.io/lm1lc3n7/gladys-ontario-511:0.1.0`).
 - **SDK `^0.16.1`**, the latest published (2026-11-27, checked on the npm registry): no change needed for a

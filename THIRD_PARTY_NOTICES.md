@@ -38,3 +38,7 @@ description, no library is copied.
 
 The only runtime dependency is `@gladysassistant/integration-sdk` (Apache-2.0); its license ships in
 `node_modules/@gladysassistant/integration-sdk/LICENSE` of the image.
+
+## Trademarks
+
+Ontario 511 and its logo are trademarks of His Majesty the King in Right of Ontario. This integration is unofficial and is not affiliated with, endorsed or sponsored by His Majesty the King in Right of Ontario.

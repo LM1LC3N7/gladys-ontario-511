@@ -24,6 +24,8 @@ lues le 2026-11-27) et le refus que 511on.ca donne à une clé absente ou fausse
 `{"Message":"Invalid Key"}`). Les tests tournent contre un faux serveur construit d'après les exemples documentés.
 Merci de signaler toute surprise sur le forum.
 
+Ontario 511 et son logo sont des marques de Sa Majesté le Roi du chef de l'Ontario. Cette intégration est non officielle, sans lien avec Sa Majesté le Roi du chef de l'Ontario ni approuvée par elle.
+
 ## Obtenir une clé de développeur
 
 1. Créez un compte sur [511on.ca](https://511on.ca/) et ouvrez l'espace développeurs
