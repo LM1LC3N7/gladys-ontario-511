@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Ontario 511 (no logo: the Open Government Licence – Ontario excludes logos and official symbols)
@@ -39,6 +41,7 @@ the notes of the version's GitHub Release.
 - The statement of the Open Government Licence – Ontario in the documentation and the configuration screen.
 - Store: `countries: ["CA"]` (the integration serves Ontario only), so `gladys_version` is `>=5.3.0`.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ontario-511/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ontario-511/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-ontario-511/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-ontario-511/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-ontario-511/releases/tag/v0.1.1
